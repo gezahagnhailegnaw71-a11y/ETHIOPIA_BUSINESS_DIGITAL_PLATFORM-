@@ -1,0 +1,495 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book business services and appointments across Ethiopia using EBDP.">
+    <meta name="theme-color" content="#176b45">
+
+    <title>Book a Service | EBDP</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="site-header">
+
+    <a class="brand" href="index.html">
+        <span class="brand-mark">E</span>
+        <span>
+            EBDP
+            <small>ETHIOPIAN BUSINESS DIGITAL PLATFORM</small>
+        </span>
+    </a>
+
+    <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="mainNav">
+        ☰
+    </button>
+
+    <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="categories.html">Categories</a>
+        <a href="search.html">Search</a>
+        <a href="favorites.html">Favorites</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-login" href="login.html">Login</a>
+        <a class="nav-register" href="register.html">Register</a>
+    </nav>
+
+</header>
+
+
+<!-- ================= MAIN ================= -->
+
+<main>
+
+    <!-- PAGE INTRODUCTION -->
+
+    <section class="section">
+
+        <div class="breadcrumb">
+            <a href="index.html">Home</a>
+            <span>›</span>
+            <a href="search.html">Search</a>
+            <span>›</span>
+            <a href="business.html">Business Details</a>
+            <span>›</span>
+            <span>Booking</span>
+        </div>
+
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">BOOK A SERVICE</span>
+
+                <h1>Request a Business Service</h1>
+
+                <p>
+                    Choose your preferred service date and time.
+                    The provider will review your booking request.
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- ================= BOOKING SECTION ================= -->
+
+    <section class="section soft-section">
+
+        <div class="booking-layout">
+
+            <!-- BOOKING FORM -->
+
+            <div class="category-card">
+
+                <h2>Booking Information</h2>
+
+                <p>
+                    Complete the form below to request your service.
+                </p>
+
+
+                <form id="bookingForm">
+
+                    <!-- BUSINESS ID -->
+
+                    <input
+                        type="hidden"
+                        id="bookingBusinessId"
+                        name="businessId">
+
+
+                    <!-- BUSINESS NAME -->
+
+                    <div class="form-group">
+
+                        <label for="bookingBusinessName">
+                            Business Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="bookingBusinessName"
+                            name="businessName"
+                            placeholder="Selected business"
+                            readonly
+                            required>
+
+                    </div>
+
+
+                    <!-- CUSTOMER NAME -->
+
+                    <div class="form-group">
+
+                        <label for="customerName">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="customerName"
+                            name="customerName"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required>
+
+                    </div>
+
+
+                    <!-- PHONE -->
+
+                    <div class="form-group">
+
+                        <label for="customerPhone">
+                            Phone Number
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="customerPhone"
+                            name="phone"
+                            placeholder="+251 9XX XXX XXX"
+                            autocomplete="tel"
+                            required>
+
+                    </div>
+
+
+                    <!-- EMAIL -->
+
+                    <div class="form-group">
+
+                        <label for="customerEmail">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="customerEmail"
+                            name="email"
+                            placeholder="example@email.com"
+                            autocomplete="email">
+
+                    </div>
+
+
+                    <!-- SERVICE -->
+
+                    <div class="form-group">
+
+                        <label for="bookingService">
+                            Select Service
+                        </label>
+
+                        <select
+                            id="bookingService"
+                            name="service"
+                            required>
+
+                            <option value="">
+                                Select a service
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- DATE -->
+
+                    <div class="form-group">
+
+                        <label for="bookingDate">
+                            Preferred Date
+                        </label>
+
+                        <input
+                            type="date"
+                            id="bookingDate"
+                            name="date"
+                            required>
+
+                    </div>
+
+
+                    <!-- TIME -->
+
+                    <div class="form-group">
+
+                        <label for="bookingTime">
+                            Preferred Time
+                        </label>
+
+                        <input
+                            type="time"
+                            id="bookingTime"
+                            name="time"
+                            required>
+
+                    </div>
+
+
+                    <!-- LOCATION -->
+
+                    <div class="form-group">
+
+                        <label for="bookingLocation">
+                            Service Location
+                        </label>
+
+                        <input
+                            type="text"
+                            id="bookingLocation"
+                            name="location"
+                            placeholder="Enter your city or service address"
+                            required>
+
+                    </div>
+
+
+                    <!-- DESCRIPTION -->
+
+                    <div class="form-group">
+
+                        <label for="bookingMessage">
+                            Additional Information
+                        </label>
+
+                        <textarea
+                            id="bookingMessage"
+                            name="message"
+                            rows="5"
+                            placeholder="Describe the service you need..."></textarea>
+
+                    </div>
+
+
+                    <!-- TERMS -->
+
+                    <div class="form-group checkbox-group">
+
+                        <label for="bookingTerms">
+
+                            <input
+                                type="checkbox"
+                                id="bookingTerms"
+                                name="terms"
+                                required>
+
+                            I confirm that the information I provided
+                            is correct.
+
+                        </label>
+
+                    </div>
+
+
+                    <!-- SUBMIT -->
+
+                    <button
+                        type="submit"
+                        id="submitBooking"
+                        class="button button-full">
+
+                        Submit Booking Request
+
+                    </button>
+
+
+                    <p
+                        id="bookingMessageStatus"
+                        class="form-message"
+                        aria-live="polite">
+                    </p>
+
+                </form>
+
+            </div>
+
+
+            <!-- BOOKING INFORMATION SIDEBAR -->
+
+            <aside>
+
+                <div class="category-card">
+
+                    <h2>Booking Summary</h2>
+
+                    <div id="bookingSummary">
+
+                        <p>
+                            <strong>Business:</strong>
+                            <span id="summaryBusiness">
+                                Not selected
+                            </span>
+                        </p>
+
+                        <p>
+                            <strong>Service:</strong>
+                            <span id="summaryService">
+                                Not selected
+                            </span>
+                        </p>
+
+                        <p>
+                            <strong>Date:</strong>
+                            <span id="summaryDate">
+                                Not selected
+                            </span>
+                        </p>
+
+                        <p>
+                            <strong>Time:</strong>
+                            <span id="summaryTime">
+                                Not selected
+                            </span>
+                        </p>
+
+                        <p>
+                            <strong>Location:</strong>
+                            <span id="summaryLocation">
+                                Not selected
+                            </span>
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="category-card">
+
+                    <h3>How Booking Works</h3>
+
+                    <ol>
+                        <li>Choose a business and service.</li>
+                        <li>Enter your contact information.</li>
+                        <li>Select your preferred date and time.</li>
+                        <li>Submit your booking request.</li>
+                        <li>The provider reviews your request.</li>
+                        <li>Check your booking status in your dashboard.</li>
+                    </ol>
+
+                </div>
+
+
+                <div class="category-card">
+
+                    <h3>Need Help?</h3>
+
+                    <p>
+                        If you have questions about booking a service,
+                        contact our support team.
+                    </p>
+
+                    <a class="button button-secondary button-full"
+                       href="contact.html">
+                        Contact Support
+                    </a>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CUSTOMER CTA ================= -->
+
+    <section class="cta-strip">
+
+        <div>
+            <span class="eyebrow">MANAGE YOUR BOOKINGS</span>
+
+            <h2>Track Your Service Requests</h2>
+
+            <p>
+                View your booking history and check provider responses
+                from your customer dashboard.
+            </p>
+        </div>
+
+        <a class="button button-light" href="customer-dashboard.html">
+            Customer Dashboard
+        </a>
+
+    </section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div>
+
+        <a class="brand footer-brand" href="index.html">
+            <span class="brand-mark">E</span>
+            <span>
+                EBDP
+                <small>ETHIOPIAN BUSINESS DIGITAL PLATFORM</small>
+            </span>
+        </a>
+
+        <p>
+            Connecting local businesses, service providers
+            and customers across Ethiopia.
+        </p>
+
+    </div>
+
+
+    <div>
+        <h3>Explore</h3>
+        <a href="index.html">Home</a>
+        <a href="categories.html">Categories</a>
+        <a href="search.html">Search</a>
+        <a href="business.html">Business Details</a>
+    </div>
+
+
+    <div>
+        <h3>Account</h3>
+        <a href="register.html">Register</a>
+        <a href="login.html">Login</a>
+        <a href="favorites.html">Favorites</a>
+        <a href="customer-dashboard.html">Customer Dashboard</a>
+    </div>
+
+
+    <div>
+        <h3>Business</h3>
+        <a href="add-business.html">Add Business</a>
+        <a href="provider-dashboard.html">Provider Dashboard</a>
+        <a href="contact.html">Contact Us</a>
+    </div>
+
+
+    <div class="copyright">
+        © <span id="year"></span> EBDP. All rights reserved.
+    </div>
+
+</footer>
+
+
+<!-- MAIN JAVASCRIPT -->
+
+<script src="script.js"></script>
+
+</body>
+</html>

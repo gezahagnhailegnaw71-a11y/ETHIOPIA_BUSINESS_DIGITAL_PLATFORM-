@@ -1,0 +1,464 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View business details, services, contact information and customer reviews across Ethiopia.">
+    <meta name="theme-color" content="#176b45">
+
+    <title>Business Details | EBDP</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="site-header">
+
+    <a class="brand" href="index.html">
+        <span class="brand-mark">E</span>
+        <span>
+            EBDP
+            <small>ETHIOPIAN BUSINESS DIGITAL PLATFORM</small>
+        </span>
+    </a>
+
+    <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="mainNav">
+        ☰
+    </button>
+
+    <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="categories.html">Categories</a>
+        <a href="search.html">Search</a>
+        <a href="favorites.html">Favorites</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-login" href="login.html">Login</a>
+        <a class="nav-register" href="register.html">Register</a>
+    </nav>
+
+</header>
+
+
+<!-- ================= MAIN ================= -->
+
+<main>
+
+    <!-- BREADCRUMB -->
+
+    <section class="section">
+
+        <div class="breadcrumb">
+            <a href="index.html">Home</a>
+            <span>›</span>
+            <a href="search.html">Search</a>
+            <span>›</span>
+            <span>Business Details</span>
+        </div>
+
+    </section>
+
+
+    <!-- BUSINESS DETAILS -->
+
+    <section class="section soft-section">
+
+        <div id="businessDetails" class="business-details-layout">
+
+            <!-- BUSINESS INFORMATION -->
+
+            <div class="business-main">
+
+                <div class="business-cover">
+
+                    <img
+                        id="businessImage"
+                        src="https://placehold.co/900x500?text=Business+Image"
+                        alt="Business photo">
+
+                </div>
+
+
+                <div class="business-information">
+
+                    <div class="business-title-row">
+
+                        <div>
+                            <span class="eyebrow" id="businessCategory">
+                                BUSINESS CATEGORY
+                            </span>
+
+                            <h1 id="businessName">
+                                Business Name
+                            </h1>
+
+                            <p id="businessLocation">
+                                <span aria-hidden="true">📍</span>
+                                Location
+                            </p>
+                        </div>
+
+                        <span
+                            id="businessVerified"
+                            class="verified-badge"
+                            hidden>
+                            ✓ Verified Business
+                        </span>
+
+                    </div>
+
+
+                    <!-- RATING -->
+
+                    <div class="business-rating">
+
+                        <span id="businessRating">
+                            ★★★★★
+                        </span>
+
+                        <span id="businessReviewCount">
+                            No reviews yet
+                        </span>
+
+                    </div>
+
+
+                    <!-- DESCRIPTION -->
+
+                    <div class="detail-section">
+
+                        <h2>About This Business</h2>
+
+                        <p id="businessDescription">
+                            Business description will appear here.
+                        </p>
+
+                    </div>
+
+
+                    <!-- SERVICES -->
+
+                    <div class="detail-section">
+
+                        <h2>Services & Products</h2>
+
+                        <div
+                            id="businessServices"
+                            class="business-grid">
+
+                            <p>
+                                Business services will appear here.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- BUSINESS ADDRESS -->
+
+                    <div class="detail-section">
+
+                        <h2>Business Location</h2>
+
+                        <p id="businessAddress">
+                            Business address will appear here.
+                        </p>
+
+                        <a
+                            id="businessMapLink"
+                            href="#"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            View Location on Map
+                        </a>
+
+                    </div>
+
+
+                    <!-- BUSINESS REVIEWS -->
+
+                    <div class="detail-section">
+
+                        <div class="section-heading">
+
+                            <div>
+                                <h2>Customer Reviews</h2>
+
+                                <p>
+                                    See what customers say about this business.
+                                </p>
+                            </div>
+
+                            <a
+                                class="button button-secondary"
+                                id="writeReviewLink"
+                                href="reviews.html">
+                                Write a Review
+                            </a>
+
+                        </div>
+
+
+                        <div
+                            id="businessReviews"
+                            class="reviews-list">
+
+                            <p>
+                                No customer reviews available yet.
+                            </p>
+
+                        </div>
+
+                        <a href="reviews.html" id="allReviewsLink">
+                            View All Reviews
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- BUSINESS CONTACT SIDEBAR -->
+
+            <aside class="business-sidebar">
+
+                <div class="category-card">
+
+                    <h2>Contact Business</h2>
+
+                    <p>
+                        Contact this provider for more information
+                        or request a service.
+                    </p>
+
+
+                    <div class="business-contact-info">
+
+                        <div>
+                            <strong>Phone</strong>
+                            <p id="businessPhone">Not provided</p>
+                        </div>
+
+                        <div>
+                            <strong>Email</strong>
+                            <p id="businessEmail">Not provided</p>
+                        </div>
+
+                        <div>
+                            <strong>Working Hours</strong>
+                            <p id="businessHours">Not provided</p>
+                        </div>
+
+                        <div>
+                            <strong>Price</strong>
+                            <p id="businessPrice">Contact for price</p>
+                        </div>
+
+                    </div>
+
+
+                    <a
+                        id="callBusiness"
+                        class="button button-full"
+                        href="#">
+                        Call Business
+                    </a>
+
+                    <a
+                        id="emailBusiness"
+                        class="button button-secondary button-full"
+                        href="#">
+                        Send Email
+                    </a>
+
+                    <a
+                        id="bookBusiness"
+                        class="button button-full"
+                        href="booking.html">
+                        Book This Service
+                    </a>
+
+
+                    <button
+                        type="button"
+                        id="favoriteBusiness"
+                        class="button button-secondary button-full">
+                        ♡ Add to Favorites
+                    </button>
+
+                </div>
+
+
+                <!-- PROVIDER INFORMATION -->
+
+                <div class="category-card">
+
+                    <h3>Business Owner</h3>
+
+                    <p id="businessOwner">
+                        Provider information will appear here.
+                    </p>
+
+                    <a
+                        id="providerProfileLink"
+                        href="provider-dashboard.html">
+                        Provider Information
+                    </a>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+
+        <!-- BUSINESS NOT FOUND -->
+
+        <div id="businessNotFound" class="empty" hidden>
+
+            <h2>Business Not Found</h2>
+
+            <p>
+                The requested business could not be found.
+                It may have been removed or the link may be incorrect.
+            </p>
+
+            <a class="button" href="search.html">
+                Search Businesses
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- RELATED BUSINESSES -->
+
+    <section class="section">
+
+        <div class="section-heading">
+
+            <div>
+                <span class="eyebrow">EXPLORE MORE</span>
+
+                <h2>Related Businesses</h2>
+
+                <p>
+                    Discover other businesses and service providers.
+                </p>
+            </div>
+
+            <a href="search.html" class="text-link">
+                View All
+            </a>
+
+        </div>
+
+
+        <div id="relatedBusinesses" class="business-grid">
+
+            <p>
+                Related businesses will appear here.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROVIDER CTA -->
+
+    <section class="cta-strip">
+
+        <div>
+            <span class="eyebrow">GROW YOUR BUSINESS</span>
+
+            <h2>Want to List Your Business?</h2>
+
+            <p>
+                Join EBDP and connect with customers across Ethiopia.
+            </p>
+        </div>
+
+        <a class="button button-light" href="add-business.html">
+            Register Your Business
+        </a>
+
+    </section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div>
+
+        <a class="brand footer-brand" href="index.html">
+            <span class="brand-mark">E</span>
+            <span>
+                EBDP
+                <small>ETHIOPIAN BUSINESS DIGITAL PLATFORM</small>
+            </span>
+        </a>
+
+        <p>
+            Connecting local businesses, service providers
+            and customers across Ethiopia.
+        </p>
+
+    </div>
+
+
+    <div>
+        <h3>Explore</h3>
+        <a href="index.html">Home</a>
+        <a href="categories.html">Categories</a>
+        <a href="search.html">Search</a>
+        <a href="business.html">Business Details</a>
+    </div>
+
+
+    <div>
+        <h3>Account</h3>
+        <a href="register.html">Register</a>
+        <a href="login.html">Login</a>
+        <a href="favorites.html">Favorites</a>
+        <a href="customer-dashboard.html">Customer Dashboard</a>
+    </div>
+
+
+    <div>
+        <h3>Business</h3>
+        <a href="add-business.html">Add Business</a>
+        <a href="provider-dashboard.html">Provider Dashboard</a>
+        <a href="contact.html">Contact Us</a>
+    </div>
+
+
+    <div class="copyright">
+        © <span id="year"></span> EBDP. All rights reserved.
+    </div>
+
+</footer>
+
+
+<!-- MAIN JAVASCRIPT -->
+
+<script src="script.js"></script>
+
+</body>
+</html>

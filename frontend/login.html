@@ -1,0 +1,411 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Login to your Ethiopian Business Digital Platform account.">
+    <meta name="theme-color" content="#176b45">
+
+    <title>Login | EBDP</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="site-header">
+
+    <a class="brand" href="index.html">
+        <span class="brand-mark">E</span>
+        <span>
+            EBDP
+            <small>ETHIOPIAN BUSINESS DIGITAL PLATFORM</small>
+        </span>
+    </a>
+
+    <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="mainNav">
+        ☰
+    </button>
+
+    <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="categories.html">Categories</a>
+        <a href="search.html">Search</a>
+        <a href="favorites.html">Favorites</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-login" href="login.html" aria-current="page">Login</a>
+        <a class="nav-register" href="register.html">Register</a>
+    </nav>
+
+</header>
+
+
+<!-- ================= MAIN ================= -->
+
+<main>
+
+    <section class="section auth-section">
+
+        <div class="auth-container">
+
+            <!-- LOGIN INTRODUCTION -->
+
+            <div class="auth-intro">
+
+                <span class="eyebrow">WELCOME BACK</span>
+
+                <h1>Login to EBDP</h1>
+
+                <p>
+                    Access your account to discover businesses,
+                    manage bookings, save favorites and grow
+                    your business across Ethiopia.
+                </p>
+
+                <div class="auth-benefits">
+
+                    <div>
+                        <span>✓</span>
+                        <p>Access your personal dashboard.</p>
+                    </div>
+
+                    <div>
+                        <span>✓</span>
+                        <p>Manage your bookings and requests.</p>
+                    </div>
+
+                    <div>
+                        <span>✓</span>
+                        <p>View your saved businesses.</p>
+                    </div>
+
+                    <div>
+                        <span>✓</span>
+                        <p>Manage your business services.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- LOGIN FORM -->
+
+            <div class="category-card auth-card">
+
+                <h2>Account Login</h2>
+
+                <p>
+                    Enter your username, registered email
+                    or phone number.
+                </p>
+
+                <form id="loginForm">
+
+                    <!-- USERNAME / EMAIL / PHONE -->
+
+                    <div class="form-group">
+
+                        <label for="loginIdentifier">
+                            Username, Email Address or Phone Number
+                        </label>
+
+                        <input
+                            type="text"
+                            id="loginIdentifier"
+                            name="identifier"
+                            placeholder="Enter username, email or phone"
+                            autocomplete="username"
+                            required>
+
+                    </div>
+
+
+                    <!-- PASSWORD -->
+
+                    <div class="form-group">
+
+                        <label for="loginPassword">
+                            Password
+                        </label>
+
+                        <input
+                            type="password"
+                            id="loginPassword"
+                            name="password"
+                            placeholder="Enter your password"
+                            autocomplete="current-password"
+                            required>
+
+                    </div>
+
+
+                    <!-- SHOW PASSWORD -->
+
+                    <div class="form-group checkbox-group">
+
+                        <label for="showLoginPassword">
+
+                            <input
+                                type="checkbox"
+                                id="showLoginPassword">
+
+                            Show Password
+
+                        </label>
+
+                    </div>
+
+
+                    <!-- REMEMBER ME -->
+
+                    <div class="form-group checkbox-group">
+
+                        <label for="rememberMe">
+
+                            <input
+                                type="checkbox"
+                                id="rememberMe"
+                                name="rememberMe">
+
+                            Remember Me
+
+                        </label>
+
+                    </div>
+
+
+                    <!-- FORGOT PASSWORD -->
+
+                    <div class="form-actions">
+
+                        <a href="contact.html">
+                            Forgot Password?
+                        </a>
+
+                    </div>
+
+
+                    <!-- SUBMIT -->
+
+                    <button
+                        type="submit"
+                        id="loginSubmit"
+                        class="button button-full">
+
+                        Login
+
+                    </button>
+
+
+                    <!-- MESSAGE -->
+
+                    <p
+                        id="loginMessage"
+                        class="form-message"
+                        aria-live="polite">
+                    </p>
+
+                </form>
+
+
+                <!-- REGISTER LINK -->
+
+                <div class="auth-switch">
+
+                    <p>
+                        Don't have an account?
+                        <a href="register.html">Create Account</a>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ADMIN LOGIN INFORMATION ================= -->
+
+    <section class="section soft-section">
+
+        <div class="section-heading">
+
+            <div>
+                <span class="eyebrow">ADMINISTRATION</span>
+
+                <h2>Administrator Account</h2>
+
+                <p>
+                    The administrator can manage platform users,
+                    business listings, bookings, reviews and reports.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="dashboard-stats">
+
+            <div class="stat-card">
+
+                <h3>Admin Login</h3>
+
+                <p>
+                    Use the default administrator account to access
+                    the EBDP administration dashboard.
+                </p>
+
+                <p>
+                    <strong>Username:</strong> Admin
+                </p>
+
+                <p>
+                    <strong>Password:</strong> admin123
+                </p>
+
+                <p>
+                    <small>
+                        Change these demo credentials before using
+                        the platform in a real environment.
+                    </small>
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ACCOUNT INFORMATION ================= -->
+
+    <section class="section soft-section">
+
+        <div class="section-heading">
+
+            <div>
+                <span class="eyebrow">YOUR EBDP ACCOUNT</span>
+
+                <h2>One Platform, Multiple Opportunities</h2>
+
+                <p>
+                    Customers can find services and manage bookings.
+                    Providers can manage their businesses and connect
+                    with customers.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="dashboard-stats">
+
+            <div class="stat-card">
+
+                <h3>Customer</h3>
+
+                <p>
+                    Search services, save favorites,
+                    book appointments and write reviews.
+                </p>
+
+                <a href="customer-dashboard.html">
+                    Customer Dashboard
+                </a>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <h3>Business Provider</h3>
+
+                <p>
+                    Manage business information,
+                    service requests and customer connections.
+                </p>
+
+                <a href="provider-dashboard.html">
+                    Provider Dashboard
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div>
+
+        <a class="brand footer-brand" href="index.html">
+            <span class="brand-mark">E</span>
+            <span>
+                EBDP
+                <small>ETHIOPIAN BUSINESS DIGITAL PLATFORM</small>
+            </span>
+        </a>
+
+        <p>
+            Connecting local businesses, service providers
+            and customers across Ethiopia.
+        </p>
+
+    </div>
+
+
+    <div>
+        <h3>Explore</h3>
+        <a href="index.html">Home</a>
+        <a href="categories.html">Categories</a>
+        <a href="search.html">Search</a>
+        <a href="business.html">Business Details</a>
+    </div>
+
+
+    <div>
+        <h3>Account</h3>
+        <a href="register.html">Register</a>
+        <a href="login.html">Login</a>
+        <a href="favorites.html">Favorites</a>
+        <a href="customer-dashboard.html">Customer Dashboard</a>
+    </div>
+
+
+    <div>
+        <h3>Business</h3>
+        <a href="add-business.html">Add Business</a>
+        <a href="provider-dashboard.html">Provider Dashboard</a>
+        <a href="contact.html">Contact Us</a>
+    </div>
+
+
+    <div class="copyright">
+        © <span id="year"></span> EBDP. All rights reserved.
+    </div>
+
+</footer>
+
+
+<!-- MAIN JAVASCRIPT -->
+
+<script src="script.js"></script>
+
+</body>
+</html>

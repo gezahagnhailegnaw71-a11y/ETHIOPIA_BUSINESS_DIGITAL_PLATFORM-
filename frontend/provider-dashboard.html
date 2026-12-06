@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Manage your business listings, bookings and customer reviews on EBDP.">
+    <title>Provider Dashboard | EBDP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container header-content">
+        <a href="index.html" class="logo">EBDP</a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+
+        <nav class="main-nav" id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="categories.html">Categories</a>
+            <a href="search.html">Find Businesses</a>
+            <a href="favorites.html">Favorites</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+            <a href="register.html" class="button">Register</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="page-banner">
+        <div class="container">
+            <h1>Provider Dashboard</h1>
+            <p>Manage your business, service requests and customer feedback.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+
+            <div class="dashboard-welcome">
+                <div class="dashboard-user">
+                    <div class="user-avatar" id="providerAvatar">P</div>
+                    <div>
+                        <h2>Welcome, <span id="providerName">Provider</span></h2>
+                        <p id="providerEmail">Manage your provider account</p>
+                        <p id="providerPhone"></p>
+                    </div>
+                </div>
+
+                <div class="dashboard-actions">
+                    <a href="add-business.html" class="button button-primary">
+                        + Add Business
+                    </a>
+                    <button type="button" class="button button-secondary" id="providerLogout">
+                        Logout
+                    </button>
+                </div>
+            </div>
+
+            <div class="dashboard-stats">
+                <div class="stat-card">
+                    <div class="stat-icon">🏢</div>
+                    <h3 id="providerTotalBusinesses">0</h3>
+                    <p>My Businesses</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">📅</div>
+                    <h3 id="providerTotalBookings">0</h3>
+                    <p>Total Bookings</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">⏳</div>
+                    <h3 id="providerPendingBookings">0</h3>
+                    <p>Pending Requests</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">⭐</div>
+                    <h3 id="providerAverageRating">0.0</h3>
+                    <p>Average Rating</p>
+                </div>
+            </div>
+
+            <div class="dashboard-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Business Verification</h2>
+                        <p>Check the verification and listing status of your businesses.</p>
+                    </div>
+                </div>
+
+                <div class="status-overview">
+                    <div class="status-card">
+                        <h3>Verification Status</h3>
+                        <p id="providerVerificationStatus">Not verified</p>
+                    </div>
+
+                    <div class="status-card">
+                        <h3>Listing Status</h3>
+                        <p id="providerListingStatus">No listing information</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>My Businesses</h2>
+                        <p>View and manage your registered business listings.</p>
+                    </div>
+
+                    <a href="add-business.html" class="button button-primary">
+                        Add New Business
+                    </a>
+                </div>
+
+                <div class="business-grid" id="providerBusinessesList">
+                    <p>Loading your businesses...</p>
+                </div>
+            </div>
+
+            <div class="dashboard-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Customer Booking Requests</h2>
+                        <p>Review requests from customers and update their status.</p>
+                    </div>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Customer</th>
+                                <th>Business</th>
+                                <th>Service</th>
+                                <th>Phone</th>
+                                <th>Date</th>
+                                <th>Time</th>
+                                <th>Location</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="providerBookingsList">
+                            <tr>
+                                <td colspan="9">Loading booking requests...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="dashboard-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Customer Reviews</h2>
+                        <p>Read feedback customers have submitted about your businesses.</p>
+                    </div>
+
+                    <a href="reviews.html" class="button button-secondary">
+                        View Reviews
+                    </a>
+                </div>
+
+                <div class="reviews-list" id="providerReviewsList">
+                    <p>No customer reviews available.</p>
+                </div>
+            </div>
+
+            <div class="dashboard-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Quick Actions</h2>
+                        <p>Manage your provider activities.</p>
+                    </div>
+                </div>
+
+                <div class="quick-links-grid">
+                    <a href="add-business.html" class="quick-link-card">
+                        <span class="quick-link-icon">➕</span>
+                        <h3>Add Business</h3>
+                        <p>Register another business or service.</p>
+                    </a>
+
+                    <a href="search.html" class="quick-link-card">
+                        <span class="quick-link-icon">🔎</span>
+                        <h3>View Platform</h3>
+                        <p>See how businesses appear to customers.</p>
+                    </a>
+
+                    <a href="reviews.html" class="quick-link-card">
+                        <span class="quick-link-icon">⭐</span>
+                        <h3>Reviews</h3>
+                        <p>View customer ratings and feedback.</p>
+                    </a>
+
+                    <a href="contact.html" class="quick-link-card">
+                        <span class="quick-link-icon">💬</span>
+                        <h3>Get Support</h3>
+                        <p>Contact the EBDP support team.</p>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-content">
+        <p>&copy; <span id="year"></span> Ethiopian Business Digital Platform (EBDP).</p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="add-business.html">Add Business</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

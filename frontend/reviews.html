@@ -1,0 +1,540 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Read and submit customer reviews and ratings for Ethiopian businesses on EBDP.">
+    <meta name="theme-color" content="#176b45">
+
+    <title>Customer Reviews | EBDP</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="site-header">
+
+    <a class="brand" href="index.html">
+        <span class="brand-mark">E</span>
+        <span>
+            EBDP
+            <small>ETHIOPIAN BUSINESS DIGITAL PLATFORM</small>
+        </span>
+    </a>
+
+    <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="mainNav">
+        ☰
+    </button>
+
+    <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="categories.html">Categories</a>
+        <a href="search.html">Search</a>
+        <a href="favorites.html">Favorites</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-login" href="login.html">Login</a>
+        <a class="nav-register" href="register.html">Register</a>
+    </nav>
+
+</header>
+
+
+<!-- ================= MAIN ================= -->
+
+<main>
+
+    <!-- PAGE INTRODUCTION -->
+
+    <section class="section">
+
+        <div class="breadcrumb">
+            <a href="index.html">Home</a>
+            <span>›</span>
+            <a href="search.html">Search</a>
+            <span>›</span>
+            <a href="business.html">Business Details</a>
+            <span>›</span>
+            <span>Reviews</span>
+        </div>
+
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">CUSTOMER FEEDBACK</span>
+
+                <h1>Business Reviews & Ratings</h1>
+
+                <p>
+                    Share your experience and help other customers
+                    choose reliable businesses across Ethiopia.
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- ================= REVIEW SUMMARY ================= -->
+
+    <section class="section soft-section">
+
+        <div class="category-card">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="eyebrow">CUSTOMER EXPERIENCE</span>
+
+                    <h2>Business Rating Summary</h2>
+
+                    <p id="reviewBusinessName">
+                        Reviews for the selected business
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="review-summary">
+
+                <div class="review-average">
+
+                    <strong id="averageRating">0.0</strong>
+
+                    <div id="averageStars" aria-label="Average rating">
+                        ☆☆☆☆☆
+                    </div>
+
+                    <p id="totalReviews">
+                        No reviews yet
+                    </p>
+
+                </div>
+
+
+                <div class="rating-breakdown">
+
+                    <div class="rating-row">
+                        <span>5 Stars</span>
+                        <progress id="rating5Progress" value="0" max="100"></progress>
+                        <span id="rating5Count">0</span>
+                    </div>
+
+                    <div class="rating-row">
+                        <span>4 Stars</span>
+                        <progress id="rating4Progress" value="0" max="100"></progress>
+                        <span id="rating4Count">0</span>
+                    </div>
+
+                    <div class="rating-row">
+                        <span>3 Stars</span>
+                        <progress id="rating3Progress" value="0" max="100"></progress>
+                        <span id="rating3Count">0</span>
+                    </div>
+
+                    <div class="rating-row">
+                        <span>2 Stars</span>
+                        <progress id="rating2Progress" value="0" max="100"></progress>
+                        <span id="rating2Count">0</span>
+                    </div>
+
+                    <div class="rating-row">
+                        <span>1 Star</span>
+                        <progress id="rating1Progress" value="0" max="100"></progress>
+                        <span id="rating1Count">0</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= WRITE REVIEW ================= -->
+
+    <section class="section">
+
+        <div class="booking-layout">
+
+            <div class="category-card">
+
+                <span class="eyebrow">SHARE YOUR EXPERIENCE</span>
+
+                <h2>Write a Review</h2>
+
+                <p>
+                    Rate the service you received and tell other customers
+                    about your experience.
+                </p>
+
+
+                <form id="reviewForm">
+
+                    <input
+                        type="hidden"
+                        id="reviewBusinessId"
+                        name="businessId">
+
+
+                    <div class="form-group">
+
+                        <label for="reviewBusinessSelect">
+                            Select Business
+                        </label>
+
+                        <select
+                            id="reviewBusinessSelect"
+                            name="businessId"
+                            required>
+
+                            <option value="">
+                                Select a business
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="reviewerName">
+                            Your Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="reviewerName"
+                            name="name"
+                            placeholder="Enter your name"
+                            autocomplete="name"
+                            required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="reviewRating">
+                            Your Rating
+                        </label>
+
+                        <select
+                            id="reviewRating"
+                            name="rating"
+                            required>
+
+                            <option value="">
+                                Select your rating
+                            </option>
+
+                            <option value="5">★★★★★ — Excellent</option>
+                            <option value="4">★★★★☆ — Very Good</option>
+                            <option value="3">★★★☆☆ — Good</option>
+                            <option value="2">★★☆☆☆ — Fair</option>
+                            <option value="1">★☆☆☆☆ — Poor</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="reviewTitle">
+                            Review Title
+                        </label>
+
+                        <input
+                            type="text"
+                            id="reviewTitle"
+                            name="title"
+                            placeholder="Give your review a title"
+                            maxlength="100"
+                            required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="reviewComment">
+                            Your Review
+                        </label>
+
+                        <textarea
+                            id="reviewComment"
+                            name="comment"
+                            rows="6"
+                            maxlength="1000"
+                            placeholder="Describe your experience with this business..."
+                            required></textarea>
+
+                    </div>
+
+
+                    <div class="form-group checkbox-group">
+
+                        <label for="reviewTerms">
+
+                            <input
+                                type="checkbox"
+                                id="reviewTerms"
+                                name="terms"
+                                required>
+
+                            I confirm that this review is based
+                            on my genuine experience.
+
+                        </label>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        id="submitReview"
+                        class="button button-full">
+
+                        Submit Review
+
+                    </button>
+
+
+                    <p
+                        id="reviewMessage"
+                        class="form-message"
+                        aria-live="polite">
+                    </p>
+
+                </form>
+
+            </div>
+
+
+            <!-- REVIEW GUIDELINES -->
+
+            <aside>
+
+                <div class="category-card">
+
+                    <h3>Review Guidelines</h3>
+
+                    <ul>
+                        <li>Write honest and helpful reviews.</li>
+                        <li>Describe your actual service experience.</li>
+                        <li>Respect business owners and other customers.</li>
+                        <li>Do not post false or misleading information.</li>
+                        <li>Do not share private personal information.</li>
+                    </ul>
+
+                </div>
+
+
+                <div class="category-card">
+
+                    <h3>Why Reviews Matter</h3>
+
+                    <p>
+                        Customer reviews help people compare businesses,
+                        understand service quality and make better decisions.
+                    </p>
+
+                </div>
+
+
+                <div class="category-card">
+
+                    <h3>Need Help?</h3>
+
+                    <p>
+                        Contact the EBDP support team if you have a
+                        problem submitting a review.
+                    </p>
+
+                    <a
+                        href="contact.html"
+                        class="button button-secondary button-full">
+                        Contact Support
+                    </a>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CUSTOMER REVIEWS ================= -->
+
+    <section class="section soft-section">
+
+        <div class="section-heading">
+
+            <div>
+                <span class="eyebrow">COMMUNITY FEEDBACK</span>
+
+                <h2>Customer Reviews</h2>
+
+                <p>
+                    Read experiences shared by customers.
+                </p>
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="reviewSort">Sort Reviews</label>
+
+                <select id="reviewSort">
+                    <option value="newest">Newest First</option>
+                    <option value="oldest">Oldest First</option>
+                    <option value="highest">Highest Rating</option>
+                    <option value="lowest">Lowest Rating</option>
+                </select>
+
+            </div>
+
+        </div>
+
+
+        <div
+            id="reviewsList"
+            class="reviews-list"
+            aria-live="polite">
+
+            <div class="empty">
+                <h3>No Reviews Available</h3>
+
+                <p>
+                    Be the first customer to share your experience.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="pagination" id="reviewsPagination">
+
+            <button
+                type="button"
+                id="previousReviewsPage"
+                class="button button-secondary"
+                disabled>
+                ← Previous
+            </button>
+
+            <span id="reviewsCurrentPage">
+                Page 1
+            </span>
+
+            <button
+                type="button"
+                id="nextReviewsPage"
+                class="button button-secondary">
+                Next →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CTA ================= -->
+
+    <section class="cta-strip">
+
+        <div>
+            <span class="eyebrow">DISCOVER BUSINESSES</span>
+
+            <h2>Find Your Next Trusted Service Provider</h2>
+
+            <p>
+                Explore local businesses and compare customer experiences.
+            </p>
+        </div>
+
+        <a class="button button-light" href="search.html">
+            Search Businesses
+        </a>
+
+    </section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div>
+
+        <a class="brand footer-brand" href="index.html">
+            <span class="brand-mark">E</span>
+            <span>
+                EBDP
+                <small>ETHIOPIAN BUSINESS DIGITAL PLATFORM</small>
+            </span>
+        </a>
+
+        <p>
+            Connecting local businesses, service providers
+            and customers across Ethiopia.
+        </p>
+
+    </div>
+
+
+    <div>
+        <h3>Explore</h3>
+        <a href="index.html">Home</a>
+        <a href="categories.html">Categories</a>
+        <a href="search.html">Search</a>
+        <a href="business.html">Business Details</a>
+    </div>
+
+
+    <div>
+        <h3>Account</h3>
+        <a href="register.html">Register</a>
+        <a href="login.html">Login</a>
+        <a href="favorites.html">Favorites</a>
+        <a href="customer-dashboard.html">Customer Dashboard</a>
+    </div>
+
+
+    <div>
+        <h3>Business</h3>
+        <a href="add-business.html">Add Business</a>
+        <a href="provider-dashboard.html">Provider Dashboard</a>
+        <a href="contact.html">Contact Us</a>
+    </div>
+
+
+    <div class="copyright">
+        © <span id="year"></span> EBDP. All rights reserved.
+    </div>
+
+</footer>
+
+
+<!-- MAIN JAVASCRIPT -->
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,351 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View your saved favorite businesses and services across Ethiopia on EBDP.">
+    <meta name="theme-color" content="#176b45">
+
+    <title>My Favorites | EBDP</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="site-header">
+
+    <a class="brand" href="index.html">
+        <span class="brand-mark">E</span>
+        <span>
+            EBDP
+            <small>ETHIOPIAN BUSINESS DIGITAL PLATFORM</small>
+        </span>
+    </a>
+
+    <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="mainNav">
+        ☰
+    </button>
+
+    <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="categories.html">Categories</a>
+        <a href="search.html">Search</a>
+        <a href="favorites.html" aria-current="page">Favorites</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-login" href="login.html">Login</a>
+        <a class="nav-register" href="register.html">Register</a>
+    </nav>
+
+</header>
+
+
+<!-- ================= MAIN ================= -->
+
+<main>
+
+    <!-- PAGE INTRODUCTION -->
+
+    <section class="section">
+
+        <div class="breadcrumb">
+            <a href="index.html">Home</a>
+            <span>›</span>
+            <span>My Favorites</span>
+        </div>
+
+        <div class="section-heading">
+
+            <div>
+                <span class="eyebrow">YOUR SAVED BUSINESSES</span>
+
+                <h1>My Favorite Businesses</h1>
+
+                <p>
+                    Keep your preferred businesses and service providers
+                    in one place so you can find them easily.
+                </p>
+            </div>
+
+            <a class="button" href="search.html">
+                + Find Businesses
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FAVORITES SUMMARY ================= -->
+
+    <section class="section soft-section">
+
+        <div class="dashboard-stats">
+
+            <div class="stat-card">
+                <span class="stat-label">Saved Businesses</span>
+                <strong id="favoritesCount">0</strong>
+                <span>Total favorites</span>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-label">Categories</span>
+                <strong id="favoriteCategoriesCount">0</strong>
+                <span>Different categories</span>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-label">Locations</span>
+                <strong id="favoriteLocationsCount">0</strong>
+                <span>Different locations</span>
+            </div>
+
+        </div>
+
+
+        <!-- ================= FAVORITES FILTER ================= -->
+
+        <div class="category-card">
+
+            <div class="section-heading">
+
+                <div>
+                    <h2>Saved Businesses</h2>
+
+                    <p>
+                        Search and organize your favorite businesses.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="filter-grid">
+
+                <div class="form-group">
+
+                    <label for="favoriteSearch">
+                        Search Favorites
+                    </label>
+
+                    <input
+                        type="search"
+                        id="favoriteSearch"
+                        placeholder="Search business name...">
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="favoriteCategory">
+                        Filter by Category
+                    </label>
+
+                    <select id="favoriteCategory">
+
+                        <option value="">All Categories</option>
+                        <option value="Computer Repair">Computer Repair</option>
+                        <option value="Electrical">Electrical Services</option>
+                        <option value="Plumbing">Plumbing</option>
+                        <option value="Printing">Printing Services</option>
+                        <option value="Education">Education</option>
+                        <option value="Construction">Construction</option>
+                        <option value="Technology">Technology</option>
+                        <option value="Automotive">Automotive</option>
+                        <option value="Beauty">Beauty</option>
+                        <option value="Cleaning">Cleaning</option>
+                        <option value="Transport">Transport</option>
+                        <option value="Other">Other</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="favoriteSort">
+                        Sort Favorites
+                    </label>
+
+                    <select id="favoriteSort">
+
+                        <option value="newest">Recently Added</option>
+                        <option value="oldest">Oldest Added</option>
+                        <option value="name">Business Name</option>
+                        <option value="rating">Highest Rating</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= FAVORITES LIST ================= -->
+
+        <div
+            id="favoritesList"
+            class="business-grid"
+            aria-live="polite">
+
+            <div class="empty">
+
+                <h3>No Favorite Businesses Yet</h3>
+
+                <p>
+                    You have not saved any businesses.
+                    Explore businesses and add your favorites.
+                </p>
+
+                <a class="button" href="search.html">
+                    Explore Businesses
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= CLEAR FAVORITES ================= -->
+
+        <div class="form-actions">
+
+            <button
+                type="button"
+                id="clearFavorites"
+                class="button button-secondary">
+
+                Clear All Favorites
+
+            </button>
+
+        </div>
+
+
+        <!-- ================= PAGINATION ================= -->
+
+        <div class="pagination" id="favoritesPagination">
+
+            <button
+                type="button"
+                id="previousFavoritesPage"
+                class="button button-secondary"
+                disabled>
+                ← Previous
+            </button>
+
+            <span id="favoritesCurrentPage">
+                Page 1
+            </span>
+
+            <button
+                type="button"
+                id="nextFavoritesPage"
+                class="button button-secondary">
+                Next →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CTA ================= -->
+
+    <section class="cta-strip">
+
+        <div>
+            <span class="eyebrow">DISCOVER MORE</span>
+
+            <h2>Find More Businesses Across Ethiopia</h2>
+
+            <p>
+                Explore local products, professional services
+                and trusted service providers.
+            </p>
+        </div>
+
+        <a class="button button-light" href="categories.html">
+            Explore Categories
+        </a>
+
+    </section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div>
+
+        <a class="brand footer-brand" href="index.html">
+            <span class="brand-mark">E</span>
+            <span>
+                EBDP
+                <small>ETHIOPIAN BUSINESS DIGITAL PLATFORM</small>
+            </span>
+        </a>
+
+        <p>
+            Connecting local businesses, service providers
+            and customers across Ethiopia.
+        </p>
+
+    </div>
+
+
+    <div>
+        <h3>Explore</h3>
+        <a href="index.html">Home</a>
+        <a href="categories.html">Categories</a>
+        <a href="search.html">Search</a>
+        <a href="business.html">Business Details</a>
+    </div>
+
+
+    <div>
+        <h3>Account</h3>
+        <a href="register.html">Register</a>
+        <a href="login.html">Login</a>
+        <a href="favorites.html">Favorites</a>
+        <a href="customer-dashboard.html">Customer Dashboard</a>
+    </div>
+
+
+    <div>
+        <h3>Business</h3>
+        <a href="add-business.html">Add Business</a>
+        <a href="provider-dashboard.html">Provider Dashboard</a>
+        <a href="contact.html">Contact Us</a>
+    </div>
+
+
+    <div class="copyright">
+        © <span id="year"></span> EBDP. All rights reserved.
+    </div>
+
+</footer>
+
+
+<!-- MAIN JAVASCRIPT -->
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,379 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore business and service categories across Ethiopia.">
+    <meta name="theme-color" content="#176b45">
+
+    <title>Categories | EBDP</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+
+    <a class="brand" href="index.html">
+        <span class="brand-mark">E</span>
+        <span>
+            EBDP
+            <small>ETHIOPIAN BUSINESS DIGITAL PLATFORM</small>
+        </span>
+    </a>
+
+    <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="mainNav">
+        ☰
+    </button>
+
+    <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="categories.html" aria-current="page">Categories</a>
+        <a href="search.html">Search</a>
+        <a href="favorites.html">Favorites</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-login" href="login.html">Login</a>
+        <a class="nav-register" href="register.html">Register</a>
+    </nav>
+
+</header>
+
+
+<!-- MAIN CONTENT -->
+<main>
+
+    <!-- PAGE INTRODUCTION -->
+    <section class="section">
+
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">EXPLORE ETHIOPIA</span>
+
+                <h1>Business Categories</h1>
+
+                <p>
+                    Find businesses, skilled professionals and services
+                    in different categories across Ethiopia.
+                </p>
+            </div>
+        </div>
+
+
+        <!-- CATEGORY SEARCH -->
+        <form
+            class="hero-search"
+            action="search.html"
+            method="GET">
+
+            <input
+                type="search"
+                name="q"
+                placeholder="Search for a category or service..."
+                aria-label="Search categories">
+
+            <button type="submit">
+                Search
+            </button>
+
+        </form>
+
+
+        <!-- CATEGORY LIST -->
+        <div class="category-grid" id="categoriesGrid">
+
+            <a class="category-card"
+               href="search.html?category=Computer%20Repair">
+
+                <div class="category-icon">💻</div>
+
+                <h3>Computer Repair</h3>
+
+                <p>
+                    Computer maintenance, troubleshooting
+                    and technical support.
+                </p>
+
+                <span class="text-link">Explore Services →</span>
+
+            </a>
+
+
+            <a class="category-card"
+               href="search.html?category=Electrical">
+
+                <div class="category-icon">⚡</div>
+
+                <h3>Electrical Services</h3>
+
+                <p>
+                    Electrical installation, maintenance
+                    and repair services.
+                </p>
+
+                <span class="text-link">Explore Services →</span>
+
+            </a>
+
+
+            <a class="category-card"
+               href="search.html?category=Plumbing">
+
+                <div class="category-icon">🔧</div>
+
+                <h3>Plumbing</h3>
+
+                <p>
+                    Water installation, pipe repair
+                    and plumbing professionals.
+                </p>
+
+                <span class="text-link">Explore Services →</span>
+
+            </a>
+
+
+            <a class="category-card"
+               href="search.html?category=Printing">
+
+                <div class="category-icon">🖨️</div>
+
+                <h3>Printing Services</h3>
+
+                <p>
+                    Printing, photocopying, graphic design
+                    and document services.
+                </p>
+
+                <span class="text-link">Explore Services →</span>
+
+            </a>
+
+
+            <a class="category-card"
+               href="search.html?category=Education">
+
+                <div class="category-icon">📚</div>
+
+                <h3>Education & Tutoring</h3>
+
+                <p>
+                    Private tutors, educational support
+                    and learning services.
+                </p>
+
+                <span class="text-link">Explore Services →</span>
+
+            </a>
+
+
+            <a class="category-card"
+               href="search.html?category=Construction">
+
+                <div class="category-icon">🏗️</div>
+
+                <h3>Construction</h3>
+
+                <p>
+                    Construction professionals,
+                    building and maintenance services.
+                </p>
+
+                <span class="text-link">Explore Services →</span>
+
+            </a>
+
+
+            <a class="category-card"
+               href="search.html?category=Technology">
+
+                <div class="category-icon">📱</div>
+
+                <h3>Technology</h3>
+
+                <p>
+                    Technology products, computer equipment
+                    and digital services.
+                </p>
+
+                <span class="text-link">Explore Services →</span>
+
+            </a>
+
+
+            <a class="category-card"
+               href="search.html?category=Automotive">
+
+                <div class="category-icon">🚗</div>
+
+                <h3>Automotive Services</h3>
+
+                <p>
+                    Vehicle maintenance, repair
+                    and automotive services.
+                </p>
+
+                <span class="text-link">Explore Services →</span>
+
+            </a>
+
+
+            <a class="category-card"
+               href="search.html?category=Beauty">
+
+                <div class="category-icon">✂️</div>
+
+                <h3>Beauty & Personal Care</h3>
+
+                <p>
+                    Hair salons, beauty services
+                    and personal care professionals.
+                </p>
+
+                <span class="text-link">Explore Services →</span>
+
+            </a>
+
+
+            <a class="category-card"
+               href="search.html?category=Cleaning">
+
+                <div class="category-icon">🧹</div>
+
+                <h3>Cleaning Services</h3>
+
+                <p>
+                    Home, office and commercial
+                    cleaning services.
+                </p>
+
+                <span class="text-link">Explore Services →</span>
+
+            </a>
+
+
+            <a class="category-card"
+               href="search.html?category=Transport">
+
+                <div class="category-icon">🚚</div>
+
+                <h3>Transport & Delivery</h3>
+
+                <p>
+                    Transportation, delivery
+                    and moving services.
+                </p>
+
+                <span class="text-link">Explore Services →</span>
+
+            </a>
+
+
+            <a class="category-card"
+               href="search.html?category=Other">
+
+                <div class="category-icon">🛠️</div>
+
+                <h3>Other Services</h3>
+
+                <p>
+                    Discover additional businesses
+                    and professional services.
+                </p>
+
+                <span class="text-link">Explore Services →</span>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- BUSINESS OWNER SECTION -->
+    <section class="cta-strip">
+
+        <div>
+            <span class="eyebrow">GROW YOUR BUSINESS</span>
+
+            <h2>Do You Provide a Service?</h2>
+
+            <p>
+                Add your business to EBDP and connect
+                with customers across Ethiopia.
+            </p>
+        </div>
+
+        <a class="button button-light" href="add-business.html">
+            Add Your Business
+        </a>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div>
+        <a class="brand footer-brand" href="index.html">
+            <span class="brand-mark">E</span>
+            <span>
+                EBDP
+                <small>ETHIOPIAN BUSINESS DIGITAL PLATFORM</small>
+            </span>
+        </a>
+
+        <p>
+            Connecting local businesses, service providers
+            and customers across Ethiopia.
+        </p>
+    </div>
+
+
+    <div>
+        <h3>Explore</h3>
+        <a href="index.html">Home</a>
+        <a href="categories.html">Categories</a>
+        <a href="search.html">Search Businesses</a>
+        <a href="business.html">Business Details</a>
+    </div>
+
+
+    <div>
+        <h3>Account</h3>
+        <a href="register.html">Register</a>
+        <a href="login.html">Login</a>
+        <a href="favorites.html">Favorites</a>
+    </div>
+
+
+    <div>
+        <h3>Business</h3>
+        <a href="add-business.html">Add Business</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="provider-dashboard.html">Provider Dashboard</a>
+    </div>
+
+
+    <div class="copyright">
+        © <span id="year"></span> EBDP. All rights reserved.
+    </div>
+
+</footer>
+
+
+<!-- MAIN JAVASCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>

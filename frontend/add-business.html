@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Add your business to the Ethiopian Business Digital Platform.">
+    <title>Add Business | EBDP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container header-content">
+        <a href="index.html" class="logo">EBDP</a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+
+        <nav class="main-nav" id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="categories.html">Categories</a>
+            <a href="search.html">Find Businesses</a>
+            <a href="favorites.html">Favorites</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+            <a href="register.html" class="button">Register</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="page-banner">
+        <div class="container">
+            <h1>Add Your Business</h1>
+            <p>Connect your business with customers across Ethiopia.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container form-container">
+            <div class="form-card">
+                <h2>Business Information</h2>
+                <p>Complete the form below. Your listing will be submitted for approval.</p>
+
+                <form id="addBusinessForm">
+
+                    <div class="form-group">
+                        <label for="businessName">Business Name *</label>
+                        <input type="text" id="businessName" name="businessName"
+                               placeholder="Enter business name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="businessCategory">Business Category *</label>
+                        <select id="businessCategory" name="businessCategory" required>
+                            <option value="">Select category</option>
+                            <option value="Computer Repair">Computer Repair</option>
+                            <option value="Electrical">Electrical Services</option>
+                            <option value="Plumbing">Plumbing</option>
+                            <option value="Printing">Printing</option>
+                            <option value="Education">Education</option>
+                            <option value="Construction">Construction</option>
+                            <option value="Technology">Technology</option>
+                            <option value="Automotive">Automotive</option>
+                            <option value="Beauty">Beauty</option>
+                            <option value="Cleaning">Cleaning</option>
+                            <option value="Transport">Transport</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="businessDescription">Business Description *</label>
+                        <textarea id="businessDescription" name="businessDescription"
+                                  rows="5" placeholder="Describe your business and services"
+                                  required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="businessServices">Services Offered *</label>
+                        <textarea id="businessServices" name="businessServices"
+                                  rows="3" placeholder="Example: Computer repair, software installation"
+                                  required></textarea>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="businessPhone">Phone Number *</label>
+                            <input type="tel" id="businessPhone" name="businessPhone"
+                                   placeholder="+251 9..." required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="businessEmail">Email Address</label>
+                            <input type="email" id="businessEmail" name="businessEmail"
+                                   placeholder="business@example.com">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="businessCity">City *</label>
+                            <input type="text" id="businessCity" name="businessCity"
+                                   placeholder="Example: Debre Berhan" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="businessPrice">Starting Price (ETB)</label>
+                            <input type="number" id="businessPrice" name="businessPrice"
+                                   min="0" step="0.01" placeholder="Example: 500">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="businessAddress">Full Address *</label>
+                        <input type="text" id="businessAddress" name="businessAddress"
+                               placeholder="Enter your business address" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="businessHours">Business Hours</label>
+                        <input type="text" id="businessHours" name="businessHours"
+                               placeholder="Example: Monday - Saturday, 8:00 AM - 6:00 PM">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="businessMapLocation">Google Maps Location Link</label>
+                        <input type="url" id="businessMapLocation" name="businessMapLocation"
+                               placeholder="https://maps.google.com/...">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="businessImage">Business Image</label>
+                        <input type="file" id="businessImage" name="businessImage"
+                               accept="image/*">
+                        <div class="image-preview" id="businessImagePreview">
+                            <img id="businessPreviewImage" src="" alt="Business image preview"
+                                 hidden>
+                        </div>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="businessTerms" name="businessTerms" required>
+                        <label for="businessTerms">
+                            I confirm that the business information is correct.
+                        </label>
+                    </div>
+
+                    <div id="addBusinessMessage" class="form-message" role="status"
+                         aria-live="polite"></div>
+
+                    <button type="submit" class="button button-primary" id="addBusinessSubmit">
+                        Submit Business
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-content">
+        <p>&copy; <span id="year"></span> Ethiopian Business Digital Platform (EBDP).</p>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

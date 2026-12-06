@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact the Ethiopian Business Digital Platform support team.">
+    <title>Contact Us | EBDP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container header-content">
+        <a href="index.html" class="logo">EBDP</a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+
+        <nav class="main-nav" id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="categories.html">Categories</a>
+            <a href="search.html">Find Businesses</a>
+            <a href="favorites.html">Favorites</a>
+            <a href="contact.html" class="active">Contact</a>
+            <a href="login.html">Login</a>
+            <a href="register.html" class="button">Register</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="page-banner">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>We are here to help you. Send us your questions or feedback.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container contact-layout">
+
+            <div class="contact-information">
+                <h2>Get in Touch</h2>
+                <p>
+                    Contact the EBDP support team for assistance with your account,
+                    business listing, bookings, or other questions.
+                </p>
+
+                <div class="contact-info-item">
+                    <h3>Our Platform</h3>
+                    <p>Ethiopian Business Digital Platform</p>
+                </div>
+
+                <div class="contact-info-item">
+                    <h3>Service Area</h3>
+                    <p>Debre Berhan and all regions of Ethiopia</p>
+                </div>
+
+                <div class="contact-info-item">
+                    <h3>Email</h3>
+                    <p>Support through the contact form</p>
+                </div>
+
+                <div class="contact-info-item">
+                    <h3>Working Hours</h3>
+                    <p>Monday - Saturday</p>
+                </div>
+            </div>
+
+            <div class="form-card">
+                <h2>Send Us a Message</h2>
+                <p>Fill in the form and submit your message.</p>
+
+                <form id="contactForm">
+
+                    <div class="form-group">
+                        <label for="contactName">Full Name *</label>
+                        <input type="text" id="contactName" name="contactName"
+                               placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactEmail">Email Address *</label>
+                        <input type="email" id="contactEmail" name="contactEmail"
+                               placeholder="example@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactPhone">Phone Number</label>
+                        <input type="tel" id="contactPhone" name="contactPhone"
+                               placeholder="+251 9...">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactSubject">Subject *</label>
+                        <select id="contactSubject" name="contactSubject" required>
+                            <option value="">Select a subject</option>
+                            <option value="General Inquiry">General Inquiry</option>
+                            <option value="Account Problem">Account Problem</option>
+                            <option value="Business Listing">Business Listing</option>
+                            <option value="Booking Problem">Booking Problem</option>
+                            <option value="Payment Question">Payment Question</option>
+                            <option value="Report a Problem">Report a Problem</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactMessage">Your Message *</label>
+                        <textarea id="contactMessage" name="contactMessage"
+                                  rows="6" placeholder="Write your message here..."
+                                  required></textarea>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="contactPrivacy"
+                               name="contactPrivacy" required>
+                        <label for="contactPrivacy">
+                            I agree to submit this information for support purposes.
+                        </label>
+                    </div>
+
+                    <div id="contactFormMessage" class="form-message"
+                         role="status" aria-live="polite"></div>
+
+                    <button type="submit" class="button button-primary" id="contactSubmit">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-content">
+        <p>&copy; <span id="year"></span> Ethiopian Business Digital Platform (EBDP).</p>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="categories.html">Categories</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

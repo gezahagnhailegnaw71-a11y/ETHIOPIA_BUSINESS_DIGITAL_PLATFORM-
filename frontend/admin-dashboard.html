@@ -1,0 +1,397 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EBDP administrator dashboard for managing businesses, users, bookings and reviews.">
+    <title>Admin Dashboard | EBDP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container header-content">
+        <a href="index.html" class="logo">EBDP</a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+
+        <nav class="main-nav" id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="categories.html">Categories</a>
+            <a href="search.html">Find Businesses</a>
+            <a href="contact.html">Contact</a>
+            <button type="button" class="button button-secondary" id="adminLogout">
+                Logout
+            </button>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="page-banner">
+        <div class="container">
+            <h1>Administrator Dashboard</h1>
+            <p>Manage and monitor the Ethiopian Business Digital Platform.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+
+            <!-- ADMIN ACCOUNT INFORMATION -->
+            <div class="dashboard-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Administrator Account</h2>
+                        <p>Demo administrator account information.</p>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="adminAccountUsername">Admin Username</label>
+                        <input type="text"
+                               id="adminAccountUsername"
+                               value="Admin"
+                               readonly>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="adminAccountPassword">Admin Password</label>
+                        <input type="text"
+                               id="adminAccountPassword"
+                               value="admin123"
+                               readonly>
+                    </div>
+                </div>
+
+                <p class="text-muted">
+                    Use these demo credentials on the Login page.
+                    This is for local development and testing only.
+                </p>
+            </div>
+
+            <!-- ADMIN WELCOME -->
+            <div class="dashboard-welcome">
+                <div class="dashboard-user">
+                    <div class="user-avatar">A</div>
+                    <div>
+                        <h2>Welcome, Administrator</h2>
+                        <p>Platform Management Center</p>
+                        <p>Username: Admin</p>
+                    </div>
+                </div>
+
+                <div class="dashboard-actions">
+                    <a href="index.html" class="button button-secondary">
+                        View Website
+                    </a>
+                </div>
+            </div>
+
+            <!-- DASHBOARD STATISTICS -->
+            <div class="dashboard-stats">
+                <div class="stat-card">
+                    <div class="stat-icon">👥</div>
+                    <h3 id="adminTotalUsers">0</h3>
+                    <p>Total Users</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">🏢</div>
+                    <h3 id="adminTotalBusinesses">0</h3>
+                    <p>Total Businesses</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">📅</div>
+                    <h3 id="adminTotalBookings">0</h3>
+                    <p>Total Bookings</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">⭐</div>
+                    <h3 id="adminTotalReviews">0</h3>
+                    <p>Total Reviews</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">⏳</div>
+                    <h3 id="adminPendingBusinesses">0</h3>
+                    <p>Pending Businesses</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">🚩</div>
+                    <h3 id="adminPendingReports">0</h3>
+                    <p>Pending Reports</p>
+                </div>
+            </div>
+
+            <!-- BUSINESS MANAGEMENT -->
+            <div class="dashboard-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Business Management</h2>
+                        <p>Review, approve, verify or remove business listings.</p>
+                    </div>
+                </div>
+
+                <div class="filter-toolbar">
+                    <div class="form-group">
+                        <label for="adminBusinessSearch">Search Businesses</label>
+                        <input type="search"
+                               id="adminBusinessSearch"
+                               placeholder="Search by business name or city">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="adminBusinessStatus">Filter by Status</label>
+                        <select id="adminBusinessStatus">
+                            <option value="all">All Businesses</option>
+                            <option value="pending">Pending</option>
+                            <option value="approved">Approved</option>
+                            <option value="rejected">Rejected</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Business Name</th>
+                                <th>Category</th>
+                                <th>Owner</th>
+                                <th>City</th>
+                                <th>Phone</th>
+                                <th>Status</th>
+                                <th>Verification</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="adminBusinessesList">
+                            <tr>
+                                <td colspan="8">Loading businesses...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- USER MANAGEMENT -->
+            <div class="dashboard-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>User Management</h2>
+                        <p>View registered customers and business providers.</p>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="adminUserSearch">Search Users</label>
+                    <input type="search"
+                           id="adminUserSearch"
+                           placeholder="Search by name, email or phone">
+                </div>
+
+                <div class="table-responsive">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Full Name</th>
+                                <th>Email</th>
+                                <th>Phone</th>
+                                <th>Role</th>
+                                <th>City</th>
+                                <th>Registration Date</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="adminUsersList">
+                            <tr>
+                                <td colspan="7">Loading users...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- BOOKING MANAGEMENT -->
+            <div class="dashboard-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Booking Management</h2>
+                        <p>Monitor customer service requests and booking records.</p>
+                    </div>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Customer</th>
+                                <th>Business</th>
+                                <th>Service</th>
+                                <th>Phone</th>
+                                <th>Date</th>
+                                <th>Time</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="adminBookingsList">
+                            <tr>
+                                <td colspan="8">Loading bookings...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- REVIEW MANAGEMENT -->
+            <div class="dashboard-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Review Management</h2>
+                        <p>Monitor customer ratings and review content.</p>
+                    </div>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Customer</th>
+                                <th>Business</th>
+                                <th>Rating</th>
+                                <th>Review Title</th>
+                                <th>Comment</th>
+                                <th>Date</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="adminReviewsList">
+                            <tr>
+                                <td colspan="7">Loading reviews...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- REPORT MANAGEMENT -->
+            <div class="dashboard-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Reports Management</h2>
+                        <p>Review reported businesses, listings and platform problems.</p>
+                    </div>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Report Type</th>
+                                <th>Reported Item</th>
+                                <th>Reason</th>
+                                <th>Submitted By</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="adminReportsList">
+                            <tr>
+                                <td colspan="7">Loading reports...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- PLATFORM SETTINGS -->
+            <div class="dashboard-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Platform Settings</h2>
+                        <p>Manage basic platform information.</p>
+                    </div>
+                </div>
+
+                <div class="form-card">
+                    <form id="adminSettingsForm">
+
+                        <div class="form-group">
+                            <label for="platformName">Platform Name</label>
+                            <input type="text"
+                                   id="platformName"
+                                   name="platformName"
+                                   value="Ethiopian Business Digital Platform">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="platformEmail">Support Email</label>
+                            <input type="email"
+                                   id="platformEmail"
+                                   name="platformEmail"
+                                   placeholder="support@example.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="platformPhone">Support Phone</label>
+                            <input type="tel"
+                                   id="platformPhone"
+                                   name="platformPhone"
+                                   placeholder="+251 9...">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="platformDescription">Platform Description</label>
+                            <textarea id="platformDescription"
+                                      name="platformDescription"
+                                      rows="4">Connecting local businesses, service providers and customers across Ethiopia.</textarea>
+                        </div>
+
+                        <div id="adminSettingsMessage"
+                             class="form-message"
+                             role="status"
+                             aria-live="polite"></div>
+
+                        <button type="submit" class="button button-primary">
+                            Save Settings
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-content">
+        <p>
+            &copy; <span id="year"></span>
+            Ethiopian Business Digital Platform (EBDP).
+        </p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
